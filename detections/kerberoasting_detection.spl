@@ -1,0 +1,2 @@
+index=main EventCode=4769 "0x17" NOT Service_Name="*$" NOT Service_Name="krbtgt"
+| table _time, host, Account_Name, Service_Name, Client_Address, Ticket_Encryption_Type, Ticket_Options, Failure_Code
